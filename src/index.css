@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import "highlight.js/styles/github-dark.css";
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatOrb {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(24px, -18px) scale(1.06);
+  }
+}
+
+@keyframes floatOrbReverse {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(-22px, 16px) scale(0.95);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeSlideIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-orb-1 {
+  animation: floatOrb 10s ease-in-out infinite;
+}
+
+.animate-orb-2 {
+  animation: floatOrbReverse 12s ease-in-out infinite;
+}
